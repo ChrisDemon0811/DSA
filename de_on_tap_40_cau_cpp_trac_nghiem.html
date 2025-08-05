@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đề ôn tập trắc nghiệm C++ - Cấu trúc dữ liệu & Giải thuật</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f9f9f9; }
+        .question { background: #fff; border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; border-radius: 8px; }
+        .question h4 { margin: 0 0 10px; }
+        .choices label { display: block; margin-bottom: 5px; }
+        .correct { color: green; font-weight: bold; }
+        .incorrect { color: red; font-weight: bold; }
+        #result { font-size: 20px; font-weight: bold; margin-top: 20px; }
+        button { padding: 10px 20px; font-size: 16px; margin-top: 20px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2>Đề ôn tập trắc nghiệm C++ - Cấu trúc dữ liệu và giải thuật (40 câu)</h2>
+    <form id="quizForm">
+<div class="question">
+  <h4>Câu 1: Kết quả của đoạn code sau là gì?</h4>
+  <pre><code>int a[] = {1, 2, 3, 4}; cout << *(a + 2);</code></pre>
+  <label><input type="radio" name="q1" value="A"> A. 1</label>
+  <label><input type="radio" name="q1" value="B"> B. 2</label>
+  <label><input type="radio" name="q1" value="C"> C. 3</label>
+  <label><input type="radio" name="q1" value="D"> D. 4</label>
+  <div id="ans1" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 2: Giá trị của `s` sau đoạn code là?</h4>
+  <pre><code>string s = "abc"; s += "def";</code></pre>
+  <label><input type="radio" name="q2" value="A"> A. "abcdef"</label>
+  <label><input type="radio" name="q2" value="B"> B. "abc def"</label>
+  <label><input type="radio" name="q2" value="C"> C. "abc"</label>
+  <label><input type="radio" name="q2" value="D"> D. "defabc"</label>
+  <div id="ans2" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 3: Cấu trúc dữ liệu nào nên dùng để triển khai ngăn xếp (stack)?</h4>
+  <label><input type="radio" name="q3" value="A"> A. Mảng</label>
+  <label><input type="radio" name="q3" value="B"> B. Danh sách liên kết</label>
+  <label><input type="radio" name="q3" value="C"> C. Cây nhị phân</label>
+  <label><input type="radio" name="q3" value="D"> D. A hoặc B đều đúng</label>
+  <div id="ans3" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 4: Phép duyệt nào của cây nhị phân trả về thứ tự: trái - gốc - phải?</h4>
+  <label><input type="radio" name="q4" value="A"> A. Preorder</label>
+  <label><input type="radio" name="q4" value="B"> B. Inorder</label>
+  <label><input type="radio" name="q4" value="C"> C. Postorder</label>
+  <label><input type="radio" name="q4" value="D"> D. Level-order</label>
+  <div id="ans4" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 5: Độ phức tạp của thuật toán tìm kiếm nhị phân là?</h4>
+  <label><input type="radio" name="q5" value="A"> A. O(n)</label>
+  <label><input type="radio" name="q5" value="B"> B. O(n log n)</label>
+  <label><input type="radio" name="q5" value="C"> C. O(log n)</label>
+  <label><input type="radio" name="q5" value="D"> D. O(1)</label>
+  <div id="ans5" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 6: Kết quả của đoạn code sau là gì?</h4>
+  <pre><code>vector<int> v = {1, 2, 3}; v.pop_back(); cout << v.size();</code></pre>
+  <label><input type="radio" name="q6" value="A"> A. 2</label>
+  <label><input type="radio" name="q6" value="B"> B. 3</label>
+  <label><input type="radio" name="q6" value="C"> C. 1</label>
+  <label><input type="radio" name="q6" value="D"> D. 0</label>
+  <div id="ans6" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 7: Hàm nào sau đây dùng để sắp xếp mảng trong C++?</h4>
+  <label><input type="radio" name="q7" value="A"> A. sort()</label>
+  <label><input type="radio" name="q7" value="B"> B. order()</label>
+  <label><input type="radio" name="q7" value="C"> C. arrange()</label>
+  <label><input type="radio" name="q7" value="D"> D. sorted()</label>
+  <div id="ans7" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 8: Phép toán nào dùng để thêm phần tử vào đuôi hàng đợi `queue`?</h4>
+  <label><input type="radio" name="q8" value="A"> A. push_back</label>
+  <label><input type="radio" name="q8" value="B"> B. pop</label>
+  <label><input type="radio" name="q8" value="C"> C. push</label>
+  <label><input type="radio" name="q8" value="D"> D. insert</label>
+  <div id="ans8" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 9: Độ phức tạp thuật toán Bubble Sort ở trường hợp xấu nhất là?</h4>
+  <label><input type="radio" name="q9" value="A"> A. O(n)</label>
+  <label><input type="radio" name="q9" value="B"> B. O(n log n)</label>
+  <label><input type="radio" name="q9" value="C"> C. O(n^2)</label>
+  <label><input type="radio" name="q9" value="D"> D. O(log n)</label>
+  <div id="ans9" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 10: Đệ quy là gì?</h4>
+  <label><input type="radio" name="q10" value="A"> A. Gọi lại chính nó</label>
+  <label><input type="radio" name="q10" value="B"> B. Gọi hàm khác</label>
+  <label><input type="radio" name="q10" value="C"> C. Gọi hàm main</label>
+  <label><input type="radio" name="q10" value="D"> D. Duyệt mảng</label>
+  <div id="ans10" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 11: Số nút lá của cây nhị phân là gì?</h4>
+  <label><input type="radio" name="q11" value="A"> A. Nút có con trái</label>
+  <label><input type="radio" name="q11" value="B"> B. Nút không có con nào</label>
+  <label><input type="radio" name="q11" value="C"> C. Nút có 1 con</label>
+  <label><input type="radio" name="q11" value="D"> D. Nút gốc</label>
+  <div id="ans11" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 12: Lệnh nào xóa phần tử đầu hàng đợi `queue`?</h4>
+  <label><input type="radio" name="q12" value="A"> A. pop()</label>
+  <label><input type="radio" name="q12" value="B"> B. pop_front()</label>
+  <label><input type="radio" name="q12" value="C"> C. erase()</label>
+  <label><input type="radio" name="q12" value="D"> D. dequeue()</label>
+  <div id="ans12" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 13: Độ phức tạp tìm kiếm tuyến tính là?</h4>
+  <label><input type="radio" name="q13" value="A"> A. O(n)</label>
+  <label><input type="radio" name="q13" value="B"> B. O(log n)</label>
+  <label><input type="radio" name="q13" value="C"> C. O(1)</label>
+  <label><input type="radio" name="q13" value="D"> D. O(n^2)</label>
+  <div id="ans13" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 14: Cấu trúc dữ liệu nào cần thiết cho duyệt theo chiều sâu (DFS)?</h4>
+  <label><input type="radio" name="q14" value="A"> A. Queue</label>
+  <label><input type="radio" name="q14" value="B"> B. Stack</label>
+  <label><input type="radio" name="q14" value="C"> C. Set</label>
+  <label><input type="radio" name="q14" value="D"> D. Heap</label>
+  <div id="ans14" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 15: Trong danh sách liên kết đơn, phần tử cuối có gì?</h4>
+  <label><input type="radio" name="q15" value="A"> A. Trỏ đến NULL</label>
+  <label><input type="radio" name="q15" value="B"> B. Trỏ đến đầu</label>
+  <label><input type="radio" name="q15" value="C"> C. Trỏ ngẫu nhiên</label>
+  <label><input type="radio" name="q15" value="D"> D. Không có liên kết</label>
+  <div id="ans15" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 16: Để truy cập phần tử thứ i trong mảng mất bao nhiêu thời gian?</h4>
+  <label><input type="radio" name="q16" value="A"> A. O(i)</label>
+  <label><input type="radio" name="q16" value="B"> B. O(1)</label>
+  <label><input type="radio" name="q16" value="C"> C. O(log i)</label>
+  <label><input type="radio" name="q16" value="D"> D. O(i^2)</label>
+  <div id="ans16" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 17: Đâu là đặc điểm của heap?</h4>
+  <label><input type="radio" name="q17" value="A"> A. Cây cân bằng</label>
+  <label><input type="radio" name="q17" value="B"> B. Tất cả nút con đều nhỏ hơn nút cha</label>
+  <label><input type="radio" name="q17" value="C"> C. Cây nhị phân hoàn chỉnh</label>
+  <label><input type="radio" name="q17" value="D"> D. Cây tìm kiếm nhị phân</label>
+  <div id="ans17" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 18: Phép duyệt Level-order dùng cấu trúc nào?</h4>
+  <label><input type="radio" name="q18" value="A"> A. Stack</label>
+  <label><input type="radio" name="q18" value="B"> B. Queue</label>
+  <label><input type="radio" name="q18" value="C"> C. Vector</label>
+  <label><input type="radio" name="q18" value="D"> D. Array</label>
+  <div id="ans18" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 19: Hàm `strlen()` trả về gì?</h4>
+  <label><input type="radio" name="q19" value="A"> A. Độ dài chuỗi C++</label>
+  <label><input type="radio" name="q19" value="B"> B. Kích thước vùng nhớ chuỗi</label>
+  <label><input type="radio" name="q19" value="C"> C. Số ký tự trong chuỗi C</label>
+  <label><input type="radio" name="q19" value="D"> D. Tổng ký tự bao gồm '\0'</label>
+  <div id="ans19" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 20: Câu nào đúng khi khai báo danh sách liên kết đơn?</h4>
+  <label><input type="radio" name="q20" value="A"> A. struct Node { int data; Node *next; };</label>
+  <label><input type="radio" name="q20" value="B"> B. class Node { public: int data; Node next; };</label>
+  <label><input type="radio" name="q20" value="C"> C. Node<int> = {data, next};</label>
+  <label><input type="radio" name="q20" value="D"> D. Node = struct (data, next)</label>
+  <div id="ans20" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 21: Kết quả của đoạn code sau là gì?</h4>
+  <pre><code>int a[] = {1, 2, 3, 4}; cout << *(a + 2);</code></pre>
+  <label><input type="radio" name="q21" value="A"> A. 1</label>
+  <label><input type="radio" name="q21" value="B"> B. 2</label>
+  <label><input type="radio" name="q21" value="C"> C. 3</label>
+  <label><input type="radio" name="q21" value="D"> D. 4</label>
+  <div id="ans21" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 22: Giá trị của `s` sau đoạn code là?</h4>
+  <pre><code>string s = "abc"; s += "def";</code></pre>
+  <label><input type="radio" name="q22" value="A"> A. "abcdef"</label>
+  <label><input type="radio" name="q22" value="B"> B. "abc def"</label>
+  <label><input type="radio" name="q22" value="C"> C. "abc"</label>
+  <label><input type="radio" name="q22" value="D"> D. "defabc"</label>
+  <div id="ans22" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 23: Cấu trúc dữ liệu nào nên dùng để triển khai ngăn xếp (stack)?</h4>
+  <label><input type="radio" name="q23" value="A"> A. Mảng</label>
+  <label><input type="radio" name="q23" value="B"> B. Danh sách liên kết</label>
+  <label><input type="radio" name="q23" value="C"> C. Cây nhị phân</label>
+  <label><input type="radio" name="q23" value="D"> D. A hoặc B đều đúng</label>
+  <div id="ans23" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 24: Phép duyệt nào của cây nhị phân trả về thứ tự: trái - gốc - phải?</h4>
+  <label><input type="radio" name="q24" value="A"> A. Preorder</label>
+  <label><input type="radio" name="q24" value="B"> B. Inorder</label>
+  <label><input type="radio" name="q24" value="C"> C. Postorder</label>
+  <label><input type="radio" name="q24" value="D"> D. Level-order</label>
+  <div id="ans24" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 25: Độ phức tạp của thuật toán tìm kiếm nhị phân là?</h4>
+  <label><input type="radio" name="q25" value="A"> A. O(n)</label>
+  <label><input type="radio" name="q25" value="B"> B. O(n log n)</label>
+  <label><input type="radio" name="q25" value="C"> C. O(log n)</label>
+  <label><input type="radio" name="q25" value="D"> D. O(1)</label>
+  <div id="ans25" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 26: Kết quả của đoạn code sau là gì?</h4>
+  <pre><code>vector<int> v = {1, 2, 3}; v.pop_back(); cout << v.size();</code></pre>
+  <label><input type="radio" name="q26" value="A"> A. 2</label>
+  <label><input type="radio" name="q26" value="B"> B. 3</label>
+  <label><input type="radio" name="q26" value="C"> C. 1</label>
+  <label><input type="radio" name="q26" value="D"> D. 0</label>
+  <div id="ans26" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 27: Hàm nào sau đây dùng để sắp xếp mảng trong C++?</h4>
+  <label><input type="radio" name="q27" value="A"> A. sort()</label>
+  <label><input type="radio" name="q27" value="B"> B. order()</label>
+  <label><input type="radio" name="q27" value="C"> C. arrange()</label>
+  <label><input type="radio" name="q27" value="D"> D. sorted()</label>
+  <div id="ans27" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 28: Phép toán nào dùng để thêm phần tử vào đuôi hàng đợi `queue`?</h4>
+  <label><input type="radio" name="q28" value="A"> A. push_back</label>
+  <label><input type="radio" name="q28" value="B"> B. pop</label>
+  <label><input type="radio" name="q28" value="C"> C. push</label>
+  <label><input type="radio" name="q28" value="D"> D. insert</label>
+  <div id="ans28" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 29: Độ phức tạp thuật toán Bubble Sort ở trường hợp xấu nhất là?</h4>
+  <label><input type="radio" name="q29" value="A"> A. O(n)</label>
+  <label><input type="radio" name="q29" value="B"> B. O(n log n)</label>
+  <label><input type="radio" name="q29" value="C"> C. O(n^2)</label>
+  <label><input type="radio" name="q29" value="D"> D. O(log n)</label>
+  <div id="ans29" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 30: Đệ quy là gì?</h4>
+  <label><input type="radio" name="q30" value="A"> A. Gọi lại chính nó</label>
+  <label><input type="radio" name="q30" value="B"> B. Gọi hàm khác</label>
+  <label><input type="radio" name="q30" value="C"> C. Gọi hàm main</label>
+  <label><input type="radio" name="q30" value="D"> D. Duyệt mảng</label>
+  <div id="ans30" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 31: Số nút lá của cây nhị phân là gì?</h4>
+  <label><input type="radio" name="q31" value="A"> A. Nút có con trái</label>
+  <label><input type="radio" name="q31" value="B"> B. Nút không có con nào</label>
+  <label><input type="radio" name="q31" value="C"> C. Nút có 1 con</label>
+  <label><input type="radio" name="q31" value="D"> D. Nút gốc</label>
+  <div id="ans31" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 32: Lệnh nào xóa phần tử đầu hàng đợi `queue`?</h4>
+  <label><input type="radio" name="q32" value="A"> A. pop()</label>
+  <label><input type="radio" name="q32" value="B"> B. pop_front()</label>
+  <label><input type="radio" name="q32" value="C"> C. erase()</label>
+  <label><input type="radio" name="q32" value="D"> D. dequeue()</label>
+  <div id="ans32" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 33: Độ phức tạp tìm kiếm tuyến tính là?</h4>
+  <label><input type="radio" name="q33" value="A"> A. O(n)</label>
+  <label><input type="radio" name="q33" value="B"> B. O(log n)</label>
+  <label><input type="radio" name="q33" value="C"> C. O(1)</label>
+  <label><input type="radio" name="q33" value="D"> D. O(n^2)</label>
+  <div id="ans33" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 34: Cấu trúc dữ liệu nào cần thiết cho duyệt theo chiều sâu (DFS)?</h4>
+  <label><input type="radio" name="q34" value="A"> A. Queue</label>
+  <label><input type="radio" name="q34" value="B"> B. Stack</label>
+  <label><input type="radio" name="q34" value="C"> C. Set</label>
+  <label><input type="radio" name="q34" value="D"> D. Heap</label>
+  <div id="ans34" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 35: Trong danh sách liên kết đơn, phần tử cuối có gì?</h4>
+  <label><input type="radio" name="q35" value="A"> A. Trỏ đến NULL</label>
+  <label><input type="radio" name="q35" value="B"> B. Trỏ đến đầu</label>
+  <label><input type="radio" name="q35" value="C"> C. Trỏ ngẫu nhiên</label>
+  <label><input type="radio" name="q35" value="D"> D. Không có liên kết</label>
+  <div id="ans35" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 36: Để truy cập phần tử thứ i trong mảng mất bao nhiêu thời gian?</h4>
+  <label><input type="radio" name="q36" value="A"> A. O(i)</label>
+  <label><input type="radio" name="q36" value="B"> B. O(1)</label>
+  <label><input type="radio" name="q36" value="C"> C. O(log i)</label>
+  <label><input type="radio" name="q36" value="D"> D. O(i^2)</label>
+  <div id="ans36" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 37: Đâu là đặc điểm của heap?</h4>
+  <label><input type="radio" name="q37" value="A"> A. Cây cân bằng</label>
+  <label><input type="radio" name="q37" value="B"> B. Tất cả nút con đều nhỏ hơn nút cha</label>
+  <label><input type="radio" name="q37" value="C"> C. Cây nhị phân hoàn chỉnh</label>
+  <label><input type="radio" name="q37" value="D"> D. Cây tìm kiếm nhị phân</label>
+  <div id="ans37" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 38: Phép duyệt Level-order dùng cấu trúc nào?</h4>
+  <label><input type="radio" name="q38" value="A"> A. Stack</label>
+  <label><input type="radio" name="q38" value="B"> B. Queue</label>
+  <label><input type="radio" name="q38" value="C"> C. Vector</label>
+  <label><input type="radio" name="q38" value="D"> D. Array</label>
+  <div id="ans38" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 39: Hàm `strlen()` trả về gì?</h4>
+  <label><input type="radio" name="q39" value="A"> A. Độ dài chuỗi C++</label>
+  <label><input type="radio" name="q39" value="B"> B. Kích thước vùng nhớ chuỗi</label>
+  <label><input type="radio" name="q39" value="C"> C. Số ký tự trong chuỗi C</label>
+  <label><input type="radio" name="q39" value="D"> D. Tổng ký tự bao gồm '\0'</label>
+  <div id="ans39" style="display:none;"></div>
+</div>
+<div class="question">
+  <h4>Câu 40: Câu nào đúng khi khai báo danh sách liên kết đơn?</h4>
+  <label><input type="radio" name="q40" value="A"> A. struct Node { int data; Node *next; };</label>
+  <label><input type="radio" name="q40" value="B"> B. class Node { public: int data; Node next; };</label>
+  <label><input type="radio" name="q40" value="C"> C. Node<int> = {data, next};</label>
+  <label><input type="radio" name="q40" value="D"> D. Node = struct (data, next)</label>
+  <div id="ans40" style="display:none;"></div>
+</div>
+
+    <button type="button" onclick="submitQuiz()">Nộp bài</button>
+    <div id="result"></div>
+    </form>
+
+    <script>
+        const answers = {
+            "q1": "C",
+            "q2": "A",
+            "q3": "D",
+            "q4": "B",
+            "q5": "C",
+            "q6": "A",
+            "q7": "A",
+            "q8": "C",
+            "q9": "C",
+            "q10": "A",
+            "q11": "B",
+            "q12": "A",
+            "q13": "A",
+            "q14": "B",
+            "q15": "A",
+            "q16": "B",
+            "q17": "C",
+            "q18": "B",
+            "q19": "C",
+            "q20": "A",
+            "q21": "C",
+            "q22": "A",
+            "q23": "D",
+            "q24": "B",
+            "q25": "C",
+            "q26": "A",
+            "q27": "A",
+            "q28": "C",
+            "q29": "C",
+            "q30": "A",
+            "q31": "B",
+            "q32": "A",
+            "q33": "A",
+            "q34": "B",
+            "q35": "A",
+            "q36": "B",
+            "q37": "C",
+            "q38": "B",
+            "q39": "C",
+            "q40": "A",
+
+        };
+
+        function submitQuiz() {
+            let score = 0;
+            const total = Object.keys(answers).length;
+
+            for (let i = 1; i <= total; i++) {
+                const q = document.querySelector('input[name="q' + i + '"]:checked');
+                const ansDiv = document.getElementById("ans" + i);
+                ansDiv.style.display = "block";
+
+                if (q) {
+                    if (q.value === answers["q" + i]) {
+                        ansDiv.innerHTML = "<span class='correct'>✓ Đúng</span>";
+                        score++;
+                    } else {
+                        ansDiv.innerHTML = "<span class='incorrect'>✗ Sai. Đáp án đúng: " + answers["q" + i] + "</span>";
+                    }
+                } else {
+                    ansDiv.innerHTML = "<span class='incorrect'>✗ Chưa chọn. Đáp án đúng: " + answers["q" + i] + "</span>";
+                }
+            }
+
+            const resultText = "Bạn làm đúng " + score + "/" + total + " câu. Điểm: " + ((score / total) * 10).toFixed(2) + "/10";
+            document.getElementById("result").innerText = resultText;
+        }
+    </script>
+</body>
+</html>
